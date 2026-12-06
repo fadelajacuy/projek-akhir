@@ -1,4 +1,4 @@
-# [Nama Game]
+# [FIND THE GOLD]
 
 Game 2D sederhana berbasis Pygame: kumpulkan koin sebanyak mungkin sambil kabur dari monster yang bergerak makin cepat setiap kali kamu mengambil koin.
 
